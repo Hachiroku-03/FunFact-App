@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/violet_gradient"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Form Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/glass_background"
+            android:padding="24dp"
+            android:elevation="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Victor Paul"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:fontFamily="sans-serif"
+                android:layout_gravity="center_horizontal"
+                android:paddingBottom="16dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🎬 Movie Review"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:fontFamily="sans-serif"
+                android:layout_gravity="center_horizontal"
+                android:paddingBottom="16dp" />
+
+            <!-- Movie Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Movie Title"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:fontFamily="sans-serif"
+                android:layout_marginTop="8dp"/>
+
+            <EditText
+                android:id="@+id/editMovieName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="e.g. Interstellar"
+                android:textColor="#000000"
+                android:textColorHint="#99000000"
+                android:background="@drawable/input_background"
+                android:padding="16dp"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif" />
+
+            <!-- Director Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Director"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:fontFamily="sans-serif"
+                android:layout_marginTop="12dp"/>
+
+            <EditText
+                android:id="@+id/editDirectorName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="e.g. Christopher Nolan"
+                android:textColor="#000000"
+                android:textColorHint="#99000000"
+                android:background="@drawable/input_background"
+                android:padding="16dp"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif" />
+
+            <!-- Year Released -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Release Year"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:fontFamily="sans-serif"
+                android:layout_marginTop="12dp"/>
+
+            <EditText
+                android:id="@+id/editYear"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="e.g. 2014"
+                android:inputType="number"
+                android:textColor="#000000"
+                android:textColorHint="#99000000"
+                android:background="@drawable/input_background"
+                android:padding="16dp"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif" />
+
+            <!-- Review Text -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your Review"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:fontFamily="sans-serif"
+                android:layout_marginTop="12dp"/>
+
+            <EditText
+                android:id="@+id/editReview"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:hint="What did you think of the movie?"
+                android:gravity="top"
+                android:inputType="textMultiLine"
+                android:textColor="#000000"
+                android:textColorHint="#99000000"
+                android:background="@drawable/input_background"
+                android:padding="16dp"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif" />
+
+            <!-- Rating -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rate the Movie"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:fontFamily="sans-serif"
+                android:layout_marginTop="16dp"/>
+
+            <RatingBar
+                android:id="@+id/ratingBar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:numStars="5"
+                android:stepSize="1"
+                android:layout_gravity="center"
+                android:layout_marginTop="4dp" />
+
+            <!-- Save Button -->
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Save Review"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:fontFamily="sans-serif"
+                android:layout_marginTop="24dp"
+                android:minHeight="56dp"
+                android:backgroundTint="#D81B60"/>
+        </LinearLayout>
+
+        <!-- Review Section -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/reviewSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:padding="20dp"
+            android:nestedScrollingEnabled="false"
+            android:contentDescription="List of submitted movie reviews" />
+
+    </LinearLayout>
+</ScrollView>
